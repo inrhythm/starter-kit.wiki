@@ -1,0 +1,1 @@
+The InRhythm Starter Kit is a boilerplate for all the standard configuration settings used across InRhythm projects. 
